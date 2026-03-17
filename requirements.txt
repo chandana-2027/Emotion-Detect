@@ -1,0 +1,8 @@
+streamlit
+torch
+torchaudio
+transformers
+matplotlib
+numpy
+scipy
+torchcodec
